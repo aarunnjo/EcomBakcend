@@ -15,6 +15,7 @@ import java.util.List;
 
 @Service
 public class ProductService {
+    //service layer
     @Autowired
     private ProductRepo repo;
     public List<Product> getAllProducts() {
